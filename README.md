@@ -4,7 +4,8 @@
 
 I'm building systems to help developers get more out of AI agents: fewer hallucinations, better context, and human-in-the-loop workflows.
 I'm passionate about computer science and technology in general, and I've worked with languages ranging from assembly to Python.
-Exploring AI tools as a hobby for now 😄 because, as Dario said, we might all be out of jobs this year.
+Exploring AI tools as a hobby for now 😄 because, as Dario said, we might all be out of jobs this year. I was never too enthusiastic about AI and LLMs,
+because they are non deterministic... But i'm now thinking of tools that can produce output A on every A prompt. (pretty daunting task i admit)
 
 ![Languages](https://git-hub-stats-card-generator.vercel.app/api/svg?username=ablondel42&type=languages&theme=github&chart=donut)
 
