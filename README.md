@@ -21,7 +21,7 @@ My previous experience in other languages played a huge role in quickly adapting
 
 ## My education
 
-I was a student at **School 42** in Brussels.  
+I'm a student at **School 42** in Brussels.  
 There I learned to code in **C / C++**, but more importantly, I learned *how to learn* from and with my peers.  
 It was an invaluable experience and I gained a lot from it.
 
